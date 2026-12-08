@@ -1,0 +1,25 @@
+# SPDX-License-Identifier: Apache-2.0 OR MIT
+# Site configuration for camt053.com, built with `make build`.
+# The paths are relative to the repository root.
+
+site_name = "camt053"
+site_title = "camt053: ISO 20022 camt.053 statements in Python"
+site_description = "Read ISO 20022 camt.053, camt.052 and camt.054 bank statements, find entries by return reason code, and generate validated reversing entries."
+base_url = "https://camt053.com"
+language = "en-GB"
+
+content_dir = "_posts"
+template_dir = "_layouts"
+output_dir = "public"
+
+# Agentic discovery: /agents.txt, /.well-known/ai-plugin.json and
+# /.well-known/mcp.json. Permissive, because the site exists to be read.
+[agents]
+agents_txt = true
+ai_plugin = true
+
+[agents.mcp]
+enabled = true
+
+[edge_headers]
+targets = ["netlify", "cloudflare"]
