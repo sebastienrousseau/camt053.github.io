@@ -7,7 +7,7 @@
 <h1 align="center">camt053.com</h1>
 
 <p align="center">
-  The website for camt053, the Python library, CLI and REST API that read ISO 20022 camt.053, camt.052 and camt.054 bank statements and generate validated reversing entries. Built with the Static Site Generator (ssg) and the camt053 theme.
+  The website for camt053, the Python library, CLI and REST API that read ISO 20022 camt.053, camt.052 and camt.054 bank statements and generate validated reversing entries. Built with the Static Site Generator (ssg) and the Statement theme.
 </p>
 
 <p align="center">
@@ -45,7 +45,7 @@ its file, ssg's quality gate, any `ssg audit` gate, or a non-canonical URL
 | Path | What it holds |
 | :--- | :--- |
 | `_posts/` | The pages, in Markdown with front matter |
-| `_layouts/` | The camt053 theme, copied from `themes/camt053` in [ssg-themes](https://github.com/sebastienrousseau/ssg-themes.github.io) by `make theme-sync` |
+| `_layouts/` | The Statement theme, copied from `themes/statement` in [ssg-themes](https://github.com/sebastienrousseau/ssg-themes.github.io) by `make theme-sync` |
 | `static/` | Files published at the site root (the fonts) |
 | `scripts/` | The post-build steps and checks `make build` runs |
 | `worker/` | The Worker script that answers `/404` with a 404 status |

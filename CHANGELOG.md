@@ -7,8 +7,9 @@ based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
-- The camt053.com product site, built with ssg 0.0.77 on the camt053
-  theme (derived from the pain001.com theme): a home page, Get started,
+- The camt053.com product site, built with ssg 0.0.77 on the Statement
+  theme (`themes/statement`, derived from the pain001.com theme; the
+  site's product copy is in page front matter): a home page, Get started,
   Features, What is camt.053?, the suite, Documentation, Security,
   Accessibility and Privacy pages, and a 404 page served with a 404
   status.

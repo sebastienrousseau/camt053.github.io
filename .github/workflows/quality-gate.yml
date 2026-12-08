@@ -43,24 +43,24 @@ jobs:
       - name: Build and audit
         run: make build
 
-  # The layouts come from the camt053 theme in ssg-themes.github.io.
+  # The layouts come from the statement theme in ssg-themes.github.io.
   # Check the theme out at a pinned commit and fail when the committed
   # _layouts/ differ from it, so a layout change made here without the
   # theme change (or the reverse) is caught in review. Bump THEME_SHA in
   # the same pull request that runs make theme-sync.
   #
-  # THEME_SHA is "pending" until themes/camt053 is published in
+  # THEME_SHA is "pending" until themes/statement is published in
   # ssg-themes.github.io; until then the job says so and checks nothing.
   layouts-theme:
     name: Layouts match the theme
     runs-on: ubuntu-latest
     timeout-minutes: 5
     env:
-      THEME_SHA: "58f1b2803cbcf10f99f53143411b822a0e19b30b"
+      THEME_SHA: "1d1ee165856e380a75e92c03bd0d2a9c06ade868"
     steps:
       - name: Theme not published yet
         if: env.THEME_SHA == 'pending'
-        run: echo "::warning::THEME_SHA is pending until themes/camt053 is published in ssg-themes.github.io."
+        run: echo "::warning::THEME_SHA is pending until themes/statement is published in ssg-themes.github.io."
 
       - name: Checkout Code
         if: env.THEME_SHA != 'pending'
@@ -80,8 +80,8 @@ jobs:
       - name: Diff _layouts/ against the theme
         if: env.THEME_SHA != 'pending'
         run: |
-          make theme-sync THEME_DIR=.theme/themes/camt053
+          make theme-sync THEME_DIR=.theme/themes/statement
           if ! git diff --exit-code -- _layouts || [ -n "$(git status --porcelain -- _layouts)" ]; then
-            echo "::error::_layouts/ differs from themes/camt053 at ${THEME_SHA}. Change the theme in ssg-themes.github.io, run make theme-sync, and bump THEME_SHA."
+            echo "::error::_layouts/ differs from themes/statement at ${THEME_SHA}. Change the theme in ssg-themes.github.io, run make theme-sync, and bump THEME_SHA."
             exit 1
           fi
