@@ -3393,7 +3393,10 @@ html.no-js .gallery-controls { display: none; }
 .cmd-block { position: relative; padding: var(--space-3) var(--space-4) var(--space-2); border-block-end: 1px solid var(--edge); }
 .cmd-block:last-of-type { border-block-end: 0; }
 .cmd-label { margin: 0; font-family: var(--font-mono); font-size: 0.8125rem; font-style: italic; }
-.cmd-block .code-body { margin: 0; padding: var(--space-2) 5.5rem var(--space-2) 0; border: 0; background: none; }
+/* The copy button sits over the end of the command row. The gap it needs
+   is a margin, not padding, so the pre's box stops short of the button and
+   no part of the button's focus area sits over the pre (WCAG 2.4.12). */
+.cmd-block .code-body { margin: 0 5.5rem 0 0; padding: var(--space-2) 0; border: 0; background: none; }
 .copy-btn {
   position: absolute;
   inset-block-start: var(--space-3);
