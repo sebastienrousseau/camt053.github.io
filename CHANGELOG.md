@@ -3,6 +3,14 @@
 All notable changes to camt053.com are documented here. The format is
 based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+### Changed
+
+- The Cloudflare Workers say what they are: `camt053` is now `camt053-site` and
+  `camt053-preview` is now `camt053-site-preview`. The route and the site are
+  unchanged.
+
 ## [0.0.2]
 
 ### Added

@@ -17,6 +17,9 @@ sebastienrousseau/camt053) before this site takes the apex.
 
 ## 1. Hosting and deploy
 
+- [x] Workers named by product and type
+  (2026-12-29: `camt053` is now `camt053-site` and `camt053-preview` is now
+  `camt053-site-preview`; earlier entries use the old names.)
 - [x] wrangler config: preview and env.production, route camt053.com/*
   (2026-12-08: `wrangler.jsonc`, `camt053-preview` with workers_dev,
   `env.production` `camt053` with route `camt053.com/*`, zone
