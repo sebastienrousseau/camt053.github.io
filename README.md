@@ -58,8 +58,8 @@ Images load only from [cloudcdn.pro](https://cloudcdn.pro/).
 
 The site is served by Cloudflare Workers static assets
 (`.github/workflows/deploy-cloudflare.yml`): a dry run on pull requests, a
-preview Worker (`camt053-preview` on workers.dev) on `feat/**` pushes,
-and the production Worker (`camt053`, route `camt053.com/*`) from `main`.
+preview Worker (`camt053-site-preview` on workers.dev) on `feat/**` pushes,
+and the production Worker (`camt053-site`, route `camt053.com/*`) from `main`.
 Production deploys only when the repository variable
 `CAMT053_APEX_CUTOVER` is `true`.
 
